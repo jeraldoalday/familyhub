@@ -85,7 +85,7 @@ The app itself requires Xcode, because the SwiftData `@Model` macro and SwiftUI
 previews are provided by the Xcode toolchain rather than the Command Line Tools:
 
 ```bash
-open FamilyHub.xcodeproj   # added in Milestone 2 — see docs/ROADMAP.md
+open FamilyHub.xcodeproj   # added in Milestone 1 — see docs/ROADMAP.md
 ```
 
 ## Repository layout
